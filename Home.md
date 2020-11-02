@@ -24,16 +24,16 @@
 |GET|/main/info|[메인 유저 정보](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%A9%94%EC%9D%B8-%EC%A0%95%EB%B3%B4)|
 |GET|/cal/day|[달별 매일 글작성 현황](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%AC%EB%B3%84-%EB%A7%A4%EC%9D%BC-%EA%B8%80%EC%9E%91%EC%84%B1-%ED%98%84%ED%99%A9)
 |GET|/cal/week|[주별 달성률](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%A3%BC%EB%B3%84-%EB%8B%AC%EC%84%B1%EB%A5%A0)
-|GET|/main/diffFeed/{nickName}|[다른 유저 프로필](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84)
+|GET|/main/diffFeed/{nickName}|[다른 유저 프로필(수정중)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84)
 |GET|main/diffFeed/{nickName}|[다른 유저 피드 최신순](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C-%EC%B5%9C%EC%8B%A0%EC%88%9C)
 |GET|main/diffFeedHit/{nickName}|[다른 유저 피드 인기순](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C-%EC%9D%B8%EA%B8%B0%EC%88%9C)
 
 ### ✌️My 서랍✌️
 |Method | Route | Info|
 |-------|-------|-----|
-|GET||[유저 검색(글감뷰에서도 같음)]()
-|GET||[글 내용 검색(글감뷰에서도 같음)]()
-|GET||[글감 검색(글감뷰에서도 같음)]()
+|GET||[유저 검색(글감뷰에서도 같음)(수정중)]()
+|GET||[글 내용 검색(글감뷰에서도 같음)(수정중)]()
+|GET||[글감 검색(글감뷰에서도 같음)(수정중)]()
 |GET|/posts/myPost|[내가 작성한 글 목록(최신순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D-(%EC%B5%9C%EC%8B%A0%EC%88%9C))|
 |GET|/posts/myPostHit|[내가 작성한 글 목록(인기순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D-(%EC%9D%B8%EA%B8%B0%EC%88%9C))|
 |GET|/posts/likes/all|[내가 좋아요 한 글 목록(최신순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D(%EC%B5%9C%EC%8B%A0%EC%88%9C))|
@@ -45,7 +45,7 @@
 |Method | Route | Info|
 |-------|-------|-----|
 |GET|/posts/popularity|[명예의 전당](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%AA%85%EC%98%88%EC%9D%98-%EC%A0%84%EB%8B%B9)|
-|POST|/posts/count|[글감과 사용된 횟수]()|
+|POST|/posts/count|[글감과 사용된 횟수(수정중)]()|
 |POST|/posts/all|[글감별 전체공개된 모든 글 목록(최신순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0(%EC%B5%9C%EC%8B%A0%EC%88%9C))|
 |POST|/posts/allHit|[글감별 전체공개된 모든 글 목록(인기순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0(%EC%9D%B8%EA%B8%B0%EC%88%9C))|
 |POST|/posts/write|[글 작성](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80-%EC%9E%91%EC%84%B1)|
@@ -63,7 +63,7 @@
 ### ⚡글감⚡
 |Method | Route | Info|
 |-------|-------|-----|
-|GET|/topic/today|[오늘의 랜덤 글감 가져오기](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%98%A4%EB%8A%98%EC%9D%98-%EB%9E%9C%EB%8D%A4-%EA%B8%80%EA%B0%90-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
+|GET|/topic/today|[오늘의 랜덤 글감 가져오기(수정중)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%98%A4%EB%8A%98%EC%9D%98-%EB%9E%9C%EB%8D%A4-%EA%B8%80%EA%B0%90-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
 |GET|/topic/usedToday|[오늘 글감 중 내가 쓴 글감](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%98%A4%EB%8A%98-%EA%B8%80%EA%B0%90-%EC%A4%91-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B8%80%EA%B0%90)|
 |GET|/topic/lastTopic|[지난 글감들(최근 2일)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%A7%80%EB%82%9C-%EA%B8%80%EA%B0%90%EB%93%A4)|
 |POST|/topic/written|[내가 쓴 글감인지 확인(블라인드 처리용)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B8%80%EA%B0%90%EC%9D%B8%EC%A7%80-%ED%99%95%EC%9D%B8)|
