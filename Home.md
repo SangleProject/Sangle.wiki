@@ -63,7 +63,7 @@
 ### ⚡글감⚡
 |Method | Route | Info|
 |-------|-------|-----|
-|GET|/topic/today|[오늘의 랜덤 글감 가져오기(수정중)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%98%A4%EB%8A%98%EC%9D%98-%EB%9E%9C%EB%8D%A4-%EA%B8%80%EA%B0%90-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
+|GET|/topic/today|[오늘의 랜덤 글감 가져오기](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%98%A4%EB%8A%98%EC%9D%98-%EB%9E%9C%EB%8D%A4-%EA%B8%80%EA%B0%90-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
 |GET|/topic/usedToday|[오늘 글감 중 내가 쓴 글감](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%98%A4%EB%8A%98-%EA%B8%80%EA%B0%90-%EC%A4%91-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B8%80%EA%B0%90)|
 |GET|/topic/lastTopic|[지난 글감들(최근 2일)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%A7%80%EB%82%9C-%EA%B8%80%EA%B0%90%EB%93%A4)|
 |POST|/topic/written|[내가 쓴 글감인지 확인(블라인드 처리용)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B8%80%EA%B0%90%EC%9D%B8%EC%A7%80-%ED%99%95%EC%9D%B8)|
