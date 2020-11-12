@@ -31,9 +31,9 @@
 ### ✌️My 서랍✌️
 |Method | Route | Info|
 |-------|-------|-----|
-|GET|main/search|[유저 검색(글감뷰에서도 같음)]()
-|GET|main/search|[글 내용 검색(글감뷰에서도 같음)]()
-|GET|main/search|[글감 검색(글감뷰에서도 같음)]()
+|GET|main/searchUser|[유저 검색(글감뷰에서도 같음)]()
+|GET|main/searchPost|[글 내용 검색(글감뷰에서도 같음)]()
+|GET|main/searchTopic|[글감 검색(글감뷰에서도 같음)]()
 |GET|/posts/myPost|[내가 작성한 글 목록(최신순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D-(%EC%B5%9C%EC%8B%A0%EC%88%9C))|
 |GET|/posts/myPostHit|[내가 작성한 글 목록(인기순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D-(%EC%9D%B8%EA%B8%B0%EC%88%9C))|
 |GET|/posts/likes/all|[내가 좋아요 한 글 목록(최신순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D(%EC%B5%9C%EC%8B%A0%EC%88%9C))|
