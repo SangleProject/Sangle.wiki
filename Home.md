@@ -27,7 +27,7 @@
 |GET|/main/info|[메인 유저 정보](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%A9%94%EC%9D%B8-%EC%A0%95%EB%B3%B4)|
 |GET|/cal/day|[달별 매일 글작성 현황](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%AC%EB%B3%84-%EB%A7%A4%EC%9D%BC-%EA%B8%80%EC%9E%91%EC%84%B1-%ED%98%84%ED%99%A9)
 |GET|/cal/week|[주별 달성률](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%A3%BC%EB%B3%84-%EB%8B%AC%EC%84%B1%EB%A5%A0)
-|GET|/main/diffFeed/{nickName}|[다른 유저 프로필](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84)
+|GET|/main/diffProfile/{nickName}|[다른 유저 프로필](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84)
 |GET|/main/diffFeed/{nickName}|[다른 유저 피드 최신순](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C-%EC%B5%9C%EC%8B%A0%EC%88%9C)
 |GET|/main/diffFeedHit/{nickName}|[다른 유저 피드 인기순](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C-%EC%9D%B8%EA%B8%B0%EC%88%9C)
 
