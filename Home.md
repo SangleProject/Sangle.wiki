@@ -48,8 +48,7 @@
 |-------|-------|-----|
 |GET|/posts/popularity|[명예의 전당](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%AA%85%EC%98%88%EC%9D%98-%EC%A0%84%EB%8B%B9)|
 |POST|/posts/count|[글감과 사용된 횟수(얘가 어디에 쓰이길래 만들어놨을까,,)]()|
-|POST|/posts/all|[글감별 전체공개된 모든 글 목록(최신순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0(%EC%B5%9C%EC%8B%A0%EC%88%9C))|
-|POST|/posts/allHit|[글감별 전체공개된 모든 글 목록(인기순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0(%EC%9D%B8%EA%B8%B0%EC%88%9C))|
+|POST|/posts/all?topic=#{topic}&filter=#{filter}|[글감별 전체공개된 모든 글 목록(최신순 or 인기순)](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0(%EC%B5%9C%EC%8B%A0%EC%88%9C))|
 |POST|/posts/write|[글 작성](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80-%EC%9E%91%EC%84%B1)|
 |PUT|/posts/update/{postIdx}|[글 수정](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80-%EC%88%98%EC%A0%95)|
 |PUT|/posts/open/{postIdx}|[글 공개여부](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B8%80-%EA%B3%B5%EA%B0%9C-%EC%97%AC%EB%B6%80)|
