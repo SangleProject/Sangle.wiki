@@ -4,6 +4,7 @@
 |Method | Route | Info|
 |-------|-------|-----|
 |POST|/users/login/login-by-apple|[애플 로그인 검증](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%95%A0%ED%94%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
+|POST|/login/refresh|[애플 리프레시](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%95%A0%ED%94%8C-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%9C)|
 |POST|/users/google|[구글 로그인 검증](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
 |PUT|/users/social|[추가 정보 입력](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%B6%94%EA%B0%80-%EC%A0%95%EB%B3%B4-%EC%9E%85%EB%A0%A5)|
 
