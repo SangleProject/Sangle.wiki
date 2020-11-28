@@ -1,20 +1,21 @@
 <br>
 
-### 📱소셜로그인📱
+### 📱로그인📱
 |Method | Route | Info|
 |-------|-------|-----|
 |POST|/users/login/login-by-apple|[애플 로그인 검증](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%95%A0%ED%94%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
 |POST|/login/refresh|[애플 리프레시](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%95%A0%ED%94%8C-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%9C)|
 |POST|/users/google|[구글 로그인 검증](https://github.com/SangleProject/API/wiki/%E2%9C%94%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D)|
 |PUT|/users/social|[추가 정보 입력](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%B6%94%EA%B0%80-%EC%A0%95%EB%B3%B4-%EC%9E%85%EB%A0%A5)|
-
-### 😛유저😛
-|Method | Route | Info|
-|-------|-------|-----|
+|PUT|/users/updateToken|[device_token 업데이트]()|
 |POST|/users/signup|[일반 회원가입](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%9D%BC%EB%B0%98-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|
 |POST|/users/signin|[일반 로그인](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%9D%BC%EB%B0%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
 |POST|/users/checkEmail|[이메일 중복체크](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC)|
 |POST|/users/checkNickName|[닉네임 중복체크](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC)|
+
+### 😛유저😛
+|Method | Route | Info|
+|-------|-------|-----|
 |GET|/users/profile|[프로필 수정하기 전 정보, My서랍에서 내 정보](https://github.com/SangleProject/API/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-%EC%A0%84-%EC%A0%95%EB%B3%B4,-My%EC%84%9C%EB%9E%8D%EC%97%90%EC%84%9C-%EB%82%B4-%EC%A0%95%EB%B3%B4)|
 |PUT|/users/update|[프로필 수정](https://github.com/SangleProject/API/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)|
 |DELETE|/users/delete|[회원탈퇴](https://github.com/SangleProject/API/wiki/%E2%9C%94%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)|
