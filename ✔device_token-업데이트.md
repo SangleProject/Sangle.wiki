@@ -3,6 +3,8 @@
 | ------ | ------------------------------------------- | --------- |
 | PUT    | /users/updateToken| 로그인 할 때마다 device_token 업데이트 |
 
+<br>
+
 ## Request Header
 
 ```json
