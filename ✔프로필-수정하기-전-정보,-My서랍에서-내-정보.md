@@ -24,11 +24,9 @@
 ### < Success >
 ```json
 {
-    "data": {
-        "profileImg": "https://outsopt26.s3.ap-northeast-2.amazonaws.com/profile7.png",
-        "nickName": "h",
-        "info": "한줄소개입니다~"
-    }
+    "profileImg": "https://outsopt26.s3.ap-northeast-2.amazonaws.com/profile6%403x.png",
+    "nickName": "hyo",
+    "info": "한줄소개입니다~"
 }
 ```
 * nickName : 사용자 닉네임 -> [닉네임 중복검사](https://github.com/SangleProject/Sangle_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-%EC%A0%84-%EC%A0%95%EB%B3%B4)
