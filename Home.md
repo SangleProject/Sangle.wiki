@@ -12,7 +12,7 @@
 |POST|/users/signin|[일반 로그인](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%9D%BC%EB%B0%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
 |POST|/users/checkEmail|[이메일 중복체크](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC)|
 |POST|/users/checkNickName|[닉네임 중복체크](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC)|
-|POST|리프레시 수정중|
+|GET|/users/refresh|[토큰 만료](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%ED%86%A0%ED%81%B0-%EB%A7%8C%EB%A3%8C)|
 
 ### 😛유저😛
 |Method | Route | Info|
