@@ -29,9 +29,7 @@
 
 ### < Success >
 ```json
-{
-    "data": null
-}
+
 ```
 
 #### ㅤ
