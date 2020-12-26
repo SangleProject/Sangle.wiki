@@ -31,8 +31,7 @@
 
 ### < Success >
 ```json
-{
-    "data": [
+[
         {
             "postIdx": 22,
             "profileImg": "https://outsopt26.s3.ap-northeast-2.amazonaws.com/profile4.png",
@@ -44,8 +43,8 @@
             "day": "토",
             "likes": 24
         }
-    ]
-}
+]
+
 ```
 * postIdx : 게시글 인덱스
 * nickName : 사용자 닉네임
@@ -59,9 +58,7 @@
 
 - 데이터가 없을 때
 ```json
-{
-    "data": null
-}
+
 ```
 
 #### ㅤ
