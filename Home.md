@@ -1,5 +1,5 @@
 <br>
-** modified, open, scraped 리스폰스 데이터 확인!!!!!
+** modified, open, scrap 리스폰스 데이터 확인!!!!!
 
 1. [다른 유저 피드](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C)
 2. [내가 작성한 글 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D)
