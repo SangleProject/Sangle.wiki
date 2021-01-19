@@ -41,6 +41,7 @@
             "date": "2020.09.03",
             "time": "PM 03:00",
             "day": "목",
+            "liked": true,
             "likes": 10
         }
 ]
@@ -53,6 +54,7 @@
 * date : 작성날짜
 * time : 작성시간
 * day : 작성요일
+* liked : 이미 좋아요 눌렀으면 true, 안 눌렀으면 false
 * likes : 좋아요 개수
 
 ### < Success >
