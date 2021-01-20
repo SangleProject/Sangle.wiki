@@ -9,6 +9,23 @@
 6. [내가 쓴 게시글 자세히  보기](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0)
 7. [다른 유저가 쓴 게시글 자세히보기+스크랩여부 추가](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0)
 
+
+** liked 리스폰스 데이터 확인!!!!!
+1. [글 내용 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80-%EB%82%B4%EC%9A%A9-%EA%B2%80%EC%83%89)
+2. [글감 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80%EA%B0%90-%EA%B2%80%EC%83%89)
+3. [다른 유저 피드](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C)
+4. [My서랍 내 글감 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94My%EC%84%9C%EB%9E%8D-%EB%82%B4-%EA%B8%80%EA%B0%90-%EA%B2%80%EC%83%89)
+5. [My서랍 담은 글감 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94My%EC%84%9C%EB%9E%8D-%EB%8B%B4%EC%9D%80-%EA%B8%80%EA%B0%90-%EA%B2%80%EC%83%89)
+6. [내가 작성한 글 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D)
+7. [내가 좋아요 한 글 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D)
+8. [내가 담은 글 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EB%8B%B4%EC%9D%80-%EA%B8%80-%EB%AA%A9%EB%A1%9D)
+9. [명예의 전당](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%AA%85%EC%98%88%EC%9D%98-%EC%A0%84%EB%8B%B9)
+10. [글감별 전체공개 된 글 가져오기](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+11. [내가 쓴 게시글 자세히 보기](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0)
+12. [다른 유저가 쓴 게시글 자세히 보기](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0)
+
+<hr>
+
 - user정보에서 한줄소개(info)가 ""이면 아직 유저가 한줄소개를 작성하지 않은 것
 - 일반회원가입 == 소셜로그인 + 추가 정보 입력
 - 리프레시 토큰 처리
