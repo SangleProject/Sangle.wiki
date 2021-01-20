@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| GET    | /main/searchMyTopic?topic=#{topic}| My서랍 담은 글감 검색 |
+| GET    | /main/searchScrapTopic?topic=#{topic}| My서랍 담은 글감 검색 |
 
 
 <br>
