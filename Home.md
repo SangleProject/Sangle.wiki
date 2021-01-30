@@ -63,7 +63,7 @@
 |GET|/cal/week|[주별 달성률](https://github.com/SangleProject/API/wiki/%E2%9C%94%EC%A3%BC%EB%B3%84-%EB%8B%AC%EC%84%B1%EB%A5%A0)
 |GET|/main/diffProfile/{nickName}|[다른 유저 프로필](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84)
 |GET|/main/diffFeed/{nickName}(?filter="popular")|[다른 유저 피드 (최신순 or 인기순)](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C)
-|GET|/main/allNotice|[공지사항 리스트]()|
+|GET|/main/allNotice|[공지사항 리스트](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EB%A6%AC%EC%8A%A4%ED%8A%B8)|
 |GET|/main/notice|[알림뷰](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%95%8C%EB%A6%BC%EB%B7%B0)|
 
 ### ✌️My 서랍✌️
