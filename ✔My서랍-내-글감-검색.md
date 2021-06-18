@@ -43,7 +43,8 @@
             "time": "AM 10:32",
             "day": "토",
             "liked": true,
-            "likes": 24
+            "likes": 24,
+            "isBan": false
         }
 ]
 
@@ -58,6 +59,7 @@
 * day : 작성요일
 * liked : 이미 좋아요 눌렀으면 true, 안 눌렀으면 false
 * likes : 좋아요 개수
+* isBan: 신고당해서 숨김 여부
 
 ### < Success >
 - 해당 글감이 없을 때
