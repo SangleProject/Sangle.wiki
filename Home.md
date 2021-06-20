@@ -12,6 +12,7 @@
 7. [글 내용 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80-%EB%82%B4%EC%9A%A9-%EA%B2%80%EC%83%89)
 8. [글감 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80%EA%B0%90-%EA%B2%80%EC%83%89)
 9. [글감별 전체공개 된 글 가져오기](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+10. [메인 정보](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%A9%94%EC%9D%B8-%EC%A0%95%EB%B3%B4)
 
 <hr>
 
