@@ -41,6 +41,9 @@
 |PUT|/users/update|[프로필 수정](https://github.com/SangleProject/API/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)|
 |DELETE|/users/delete|[회원탈퇴](https://github.com/SangleProject/API/wiki/%E2%9C%94%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)|
 |GET|/badgeList|[배지 리스트뷰](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%B0%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8%EB%B7%B0)|
+|POST|/users/addBlocking/{blockUserIdx}|[유저 차단]()|
+|DELETE|/users/deleteBlocking/{blockUserIdx}|[유저 차단 해제]()|
+|GET|/users/blockList|[유저 차단 목록]()|
 
 ### 📍메인📍
 |Method | Route | Info|
