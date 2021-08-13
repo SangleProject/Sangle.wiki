@@ -1,18 +1,11 @@
 🌟🌟 추가부분 🌟🌟
 
-1. [신고 접수](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%8B%A0%EA%B3%A0%EC%A0%91%EC%88%98)
+1. [유저 차단](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80-%EC%B0%A8%EB%8B%A8)
+2. [유저 차단 해제](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80-%EC%B0%A8%EB%8B%A8-%ED%95%B4%EC%A0%9C)
+3. [유저 차단 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80-%EC%B0%A8%EB%8B%A8-%EB%AA%A9%EB%A1%9D)
 
 🌟🌟 수정부분 🌟🌟
-1. [내가 좋아요 한 글 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D)
-2. [내가 작성한 글 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EA%B8%80-%EB%AA%A9%EB%A1%9D) (isBan: true -> 신고되어 삭제된 글입니다 문구로 변경해주기)
-3. [내가 담은 글 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%82%B4%EA%B0%80-%EB%8B%B4%EC%9D%80-%EA%B8%80-%EB%AA%A9%EB%A1%9D)
-4. [다른 유저 피드](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C)
-5. [My서랍 내 글감 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94My%EC%84%9C%EB%9E%8D-%EB%82%B4-%EA%B8%80%EA%B0%90-%EA%B2%80%EC%83%89) (isBan: true -> 신고되어 삭제된 글입니다 문구로 변경해주기)
-6. [My서랍 담은 글감 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94My%EC%84%9C%EB%9E%8D-%EB%8B%B4%EC%9D%80-%EA%B8%80%EA%B0%90-%EA%B2%80%EC%83%89) (isBan: true -> 신고되어 삭제된 글입니다 문구로 변경해주기)
-7. [글 내용 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80-%EB%82%B4%EC%9A%A9-%EA%B2%80%EC%83%89)
-8. [글감 검색](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80%EA%B0%90-%EA%B2%80%EC%83%89)
-9. [글감별 전체공개 된 글 가져오기](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EA%B8%80%EA%B0%90%EB%B3%84-%EC%A0%84%EC%B2%B4%EA%B3%B5%EA%B0%9C-%EB%90%9C-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
-10. [메인 정보](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%A9%94%EC%9D%B8-%EC%A0%95%EB%B3%B4)
+1. [다른 유저 프로필](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84)
 
 <hr>
 
@@ -41,9 +34,9 @@
 |PUT|/users/update|[프로필 수정](https://github.com/SangleProject/API/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)|
 |DELETE|/users/delete|[회원탈퇴](https://github.com/SangleProject/API/wiki/%E2%9C%94%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)|
 |GET|/badgeList|[배지 리스트뷰](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%B0%B0%EC%A7%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8%EB%B7%B0)|
-|POST|/users/addBlocking/{blockUserIdx}|[유저 차단]()|
-|DELETE|/users/deleteBlocking/{blockUserIdx}|[유저 차단 해제]()|
-|GET|/users/blockList|[유저 차단 목록]()|
+|POST|/users/addBlocking/{blockUserIdx}|[유저 차단](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80-%EC%B0%A8%EB%8B%A8)|
+|DELETE|/users/deleteBlocking/{blockUserIdx}|[유저 차단 해제](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80-%EC%B0%A8%EB%8B%A8-%ED%95%B4%EC%A0%9C)|
+|GET|/users/blockList|[유저 차단 목록](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80-%EC%B0%A8%EB%8B%A8-%EB%AA%A9%EB%A1%9D)|
 
 ### 📍메인📍
 |Method | Route | Info|
