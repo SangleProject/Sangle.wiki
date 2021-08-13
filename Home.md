@@ -6,6 +6,7 @@
 
 🌟🌟 수정부분 🌟🌟
 1. [다른 유저 프로필](https://github.com/SangleProject/API/wiki/%E2%9C%94%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84)
+2. [명예의 전당](https://github.com/SangleProject/Sangle/wiki/%E2%9C%94%EB%AA%85%EC%98%88%EC%9D%98-%EC%A0%84%EB%8B%B9)
 
 <hr>
 
